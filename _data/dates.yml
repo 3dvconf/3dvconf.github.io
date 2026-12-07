@@ -35,18 +35,18 @@ previous-years:
    date: Dec 02, 2026
    countdown: 2026/12/02 19:00:00 +0000 # 19:00 UTC = 11:00 PST (DST ends Nov 1)
    enabled: true
-#  - name: Dissertation Award Pre-nomination
-#    date: November 07, 2025
-#    countdown: 2025/11/07 18:00:00 # PDT = UTC -0700 = 18-7 = 11:00:00
-#    enabled: true
-#  - name: Dissertation Award Nomination
-#    date: December 01, 2025
-#    countdown: 2025/12/01 18:00:00 # PDT = UTC -0700 = 18-7 = 11:00:00
-#    enabled: true
-#  - name: Nectar Track Submissions
-#    date: February 15, 2026
-#    countdown: 2026/02/15 18:00:00 # PDT = UTC -0700 = 18-7 = 11:00:00
-#    enabled: true
+ - name: Dissertation Award Pre-nomination
+   date: Dec 31, 2026
+   countdown: 2027/01/01 11:59:59 +0000 # Dec 31 23:59:59 AoE (UTC-12) = Jan 01 11:59:59 UTC
+   enabled: true
+ - name: Dissertation Award Nomination
+   date: Jan 20, 2027
+   countdown: 2027/01/21 11:59:59 +0000 # Jan 20 23:59:59 AoE (UTC-12) = Jan 21 11:59:59 UTC
+   enabled: true
+ - name: Nectar Track Submissions
+   date: Feb 15, 2027
+   countdown: 2027/02/15 19:00:00 +0000 # 19:00 UTC = 11:00 PST
+   enabled: true
  - name: Main conference
    date: Apr 6-9, 2027
    countdown: 2027/04/6 07:59:59 +0200 # CEST = UTC+2
